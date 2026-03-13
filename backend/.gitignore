@@ -1,0 +1,14 @@
+# Pasta de dependências
+node_modules/
+dist/
+build/
+
+# Configurações locais e senhas
+.env
+
+# Arquivos do Sistema Operacional
+.DS_Store
+Thumbs.db
+
+# Dados do banco (persistência local)
+postgres_data/
